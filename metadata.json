@@ -1,0 +1,8 @@
+{
+  "name": "Remix ASK CHAT FOR THIS PROGRAM قَصّ ستوديو PDF | PDF Crop Studio",
+  "description": "عارض ملفات PDF احترافي ونظام قص دقيق متعدد الأدوات مع إدارة النتائج والتكامل مع Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

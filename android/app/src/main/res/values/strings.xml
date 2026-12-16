@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">PDF Crop Studio</string>
+    <string name="title_activity_main">PDF Crop Studio</string>
+    <string name="package_name">com.pdfcropstudio.app</string>
+    <string name="custom_url_scheme">com.pdfcropstudio.app</string>
+</resources>

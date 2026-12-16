@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#1e3a8a" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+  </defs>
+  <rect x="24" y="24" width="464" height="464" rx="108" fill="url(#bgGrad)" />
+  <!-- Document sheet -->
+  <path d="M150 104h148l76 76v228a24 24 0 0 1-24 24H150a24 24 0 0 1-24-24V128a24 24 0 0 1 24-24z" fill="#ffffff" />
+  <path d="M298 104v52a24 24 0 0 0 24 24h52z" fill="#bfdbfe" />
+  <!-- Document text lines -->
+  <rect x="160" y="160" width="96" height="14" rx="7" fill="#cbd5e1" />
+  <rect x="160" y="190" width="160" height="12" rx="6" fill="#e2e8f0" />
+  <!-- Crop region frame -->
+  <rect x="156" y="226" width="192" height="156" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="10" stroke-dasharray="18 10" />
+  <!-- Crop inner graphic -->
+  <path d="M182 350l42-50 36 38 26-26 36 38H182z" fill="url(#accentGrad)" opacity="0.88" />
+  <circle cx="292" cy="272" r="18" fill="#f59e0b" />
+  <!-- Corner handles -->
+  <rect x="144" y="214" width="24" height="24" rx="6" fill="#2563eb" stroke="#ffffff" stroke-width="4" />
+  <rect x="336" y="214" width="24" height="24" rx="6" fill="#2563eb" stroke="#ffffff" stroke-width="4" />
+  <rect x="144" y="370" width="24" height="24" rx="6" fill="#2563eb" stroke="#ffffff" stroke-width="4" />
+  <rect x="336" y="370" width="24" height="24" rx="6" fill="#2563eb" stroke="#ffffff" stroke-width="4" />
+</svg>
